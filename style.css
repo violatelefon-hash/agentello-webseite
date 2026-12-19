@@ -250,3 +250,6 @@ button.vid:hover{border-style:solid}
 @media (min-width:2200px){.brand img{height:144px}.nav{height:162px}}
 @media (max-width:860px){.brand img{height:72px}.nav{height:88px}}
 @media (max-width:520px){.brand img{height:48px}.nav{height:68px}}
+/* Mindmap-Unterzeile (19.12.2026) */
+.mmw figcaption span{color:var(--accent)}
+@media (min-width:601px){.mmw figcaption{margin-top:-28px;position:relative;z-index:2}}
