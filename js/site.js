@@ -1,0 +1,2 @@
+document.querySelector(".theme").addEventListener("click",function(){var r=document.documentElement,d=r.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),n=d==="dark"?"light":"dark";r.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}});
+document.addEventListener("click",function(e){var l=document.querySelector(".lang");if(l&&!l.contains(e.target))l.open=false});
