@@ -278,3 +278,15 @@ button.vid:hover{border-style:solid}
 .card.pk.pk-check{border-color:rgba(227,185,103,.28);background:linear-gradient(165deg,rgba(227,185,103,.07),transparent 45%),var(--card,#1E1E21)}
 .card.pk.emp{border-color:var(--gold,#E3B967);box-shadow:0 0 0 1px var(--gold,#E3B967),0 30px 60px -30px rgba(227,185,103,.45)}
 .pk-badge.lila{background:var(--gold,#E3B967)}
+/* ganze Paket-Kachel klickbar */
+.card.pk{position:relative}
+.pk-link{position:absolute;inset:0;border-radius:inherit;z-index:1}
+.card.pk:has(.pk-link){cursor:pointer;transition:transform .2s,border-color .2s}
+.card.pk:has(.pk-link):hover{transform:translateY(-3px);border-color:var(--gold,#E3B967)}
+.pk-link:focus-visible{outline:2px solid var(--gold,#E3B967);outline-offset:3px}
+.card.pk .pk-btn{position:relative;z-index:2}
+/* KI-Check: Preis mit kleinem Hinweis daneben */
+.pk-preisrow{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:18px}
+.pk-preisrow .pk-preis{margin-top:0}
+.pk-hint{display:inline-flex;align-items:center;gap:5px;color:var(--gold,#E3B967);font-size:.8rem;font-weight:600;font-style:italic;opacity:.9}
+.pk-hint::before{content:"";width:12px;height:12px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat}
