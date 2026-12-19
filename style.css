@@ -294,3 +294,17 @@ button.vid:hover{border-style:solid}
 .hero.sub .pk-preis{font-size:clamp(3.2rem,6.5vw,4.8rem);line-height:1.05}
 .hero.sub .pk-preis span{font-size:.4em!important}
 .hero.sub .pk-hint{font-size:.95rem}
+/* Paket-Kacheln: Zeilen bündig (Preise auf einer Linie) */
+@media (min-width:1101px){
+ .pk-grid{grid-template-rows:auto auto auto 1fr auto}
+ .card.pk{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;align-content:start}
+ .card.pk>h3{align-self:end}
+ .card.pk>.pk-pricebox,.card.pk>.pk-preisrow{margin-top:18px;align-self:start}
+ .card.pk>ul{align-self:start}
+ .card.pk>.pk-btn{align-self:end;justify-self:start}
+}
+.pk-pricebox .pk-preis{margin-top:0}
+.pk-pricebox{margin-top:18px}
+.pk-preisrow{min-height:0}
+.card.pk.emp{overflow:visible}
+.card.pk .pk-badge{position:absolute;top:-12px;left:26px;margin:0;z-index:2}
