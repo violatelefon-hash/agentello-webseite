@@ -268,7 +268,7 @@ button.vid:hover{border-style:solid}
 .card.pk.emp{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 30px 60px -30px rgba(162,123,255,.55)}
 .card.pk.pk-check{border-color:rgba(227,185,103,.6);background:linear-gradient(165deg,rgba(227,185,103,.16),transparent 60%),var(--card,#1E1E21)}
 .pk-btn{margin-top:18px;align-self:flex-start;background:var(--gold,#E3B967)!important;color:var(--bg)!important;border-color:var(--gold,#E3B967)!important}
-.pk-mehr{margin-top:18px;color:var(--accent);text-decoration:none;font-weight:600;font-size:.92rem}
+.pk-mehr{margin-top:18px;color:var(--gold,#E3B967);text-decoration:none;font-weight:600;font-size:.92rem}
 .pk-note{margin-top:18px}
 .pk-preis{white-space:nowrap}
 @media (min-width:1101px) and (max-width:1400px){.pk-preis{font-size:1.7rem}}
