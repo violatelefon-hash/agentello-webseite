@@ -291,6 +291,6 @@ button.vid:hover{border-style:solid}
 .pk-hint{display:inline-flex;align-items:center;gap:5px;color:var(--gold,#E3B967);font-size:.8rem;font-weight:600;font-style:italic;opacity:.9}
 .pk-hint::before{content:"";width:12px;height:12px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat}
 /* Unterseiten: Preis groß */
-.hero.sub .pk-preis{font-size:clamp(2.6rem,5vw,3.8rem);line-height:1.1}
+.hero.sub .pk-preis{font-size:clamp(3.2rem,6.5vw,4.8rem);line-height:1.05}
 .hero.sub .pk-preis span{font-size:.4em!important}
 .hero.sub .pk-hint{font-size:.95rem}
