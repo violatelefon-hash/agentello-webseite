@@ -244,3 +244,9 @@ button.vid:hover{border-style:solid}
 .vid.thumb{position:relative;isolation:isolate;background-size:cover;background-position:center;border-style:solid;color:#fff}
 .vid.thumb::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.72));z-index:-1}
 .vid.thumb b{color:#fff}.vid.thumb span,.vid.thumb small{color:rgba(255,255,255,.85)}.vid.thumb small a{color:#fff;text-decoration:underline}
+/* Logo oben größer (19.12.2026), ca. 1,5-fach */
+.brand img{height:96px}.nav{height:112px}
+@media (min-width:1500px){.brand img{height:114px}.nav{height:132px}}
+@media (min-width:2200px){.brand img{height:144px}.nav{height:162px}}
+@media (max-width:860px){.brand img{height:72px}.nav{height:88px}}
+@media (max-width:520px){.brand img{height:48px}.nav{height:68px}}
