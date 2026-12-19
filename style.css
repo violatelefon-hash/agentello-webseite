@@ -278,3 +278,10 @@ button.vid:hover{border-style:solid}
 .card.pk.pk-check{border-color:rgba(227,185,103,.28);background:linear-gradient(165deg,rgba(227,185,103,.07),transparent 45%),var(--card,#1E1E21)}
 .card.pk.emp{border-color:var(--gold,#E3B967);box-shadow:0 0 0 1px var(--gold,#E3B967),0 30px 60px -30px rgba(227,185,103,.45)}
 .pk-badge.lila{background:var(--gold,#E3B967)}
+/* ganze Paket-Kachel klickbar */
+.card.pk{position:relative}
+.pk-link{position:absolute;inset:0;border-radius:inherit;z-index:1}
+.card.pk:has(.pk-link){cursor:pointer;transition:transform .2s,border-color .2s}
+.card.pk:has(.pk-link):hover{transform:translateY(-3px);border-color:var(--gold,#E3B967)}
+.pk-link:focus-visible{outline:2px solid var(--gold,#E3B967);outline-offset:3px}
+.card.pk .pk-btn{position:relative;z-index:2}
