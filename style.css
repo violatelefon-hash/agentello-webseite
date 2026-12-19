@@ -274,3 +274,7 @@ button.vid:hover{border-style:solid}
 @media (min-width:1101px) and (max-width:1400px){.pk-preis{font-size:1.7rem}}
 .pk-flag{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:3px 10px 3px 8px;border-radius:6px;background:rgba(227,185,103,.16);border:1px solid rgba(227,185,103,.45);color:var(--gold,#E3B967);font-size:.75rem;font-weight:700;letter-spacing:.02em;position:relative}
 .pk-flag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold,#E3B967)}
+/* 20.12.2026: KI-Check wie Start/Komplett, Büro (empfohlen) mit Goldrand */
+.card.pk.pk-check{border-color:rgba(227,185,103,.28);background:linear-gradient(165deg,rgba(227,185,103,.07),transparent 45%),var(--card,#1E1E21)}
+.card.pk.emp{border-color:var(--gold,#E3B967);box-shadow:0 0 0 1px var(--gold,#E3B967),0 30px 60px -30px rgba(227,185,103,.45)}
+.pk-badge.lila{background:var(--gold,#E3B967)}
