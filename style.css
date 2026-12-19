@@ -270,3 +270,5 @@ button.vid:hover{border-style:solid}
 .pk-btn{margin-top:18px;align-self:flex-start;background:var(--gold,#E3B967)!important;color:var(--bg)!important;border-color:var(--gold,#E3B967)!important}
 .pk-mehr{margin-top:18px;color:var(--accent);text-decoration:none;font-weight:600;font-size:.92rem}
 .pk-note{margin-top:18px}
+.pk-preis{white-space:nowrap}
+@media (min-width:1101px) and (max-width:1400px){.pk-preis{font-size:1.7rem}}
