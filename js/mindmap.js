@@ -7,14 +7,14 @@ var SCHWACH=(navigator.hardwareConcurrency||8)<=4||matchMedia('(max-width:600px)
 var A='#A27BFF';
 /* Beispiel-Daten: fiktive Assistenten, keine echten Personen */
 var D={mitte:{titel:'Mensch',zeile:''},gruppen:[
- {name:'Büro',pos:[-200,60,15],agenten:[
-  ['E-Mail-Assistent','Sortiert Ihr Postfach und bereitet Antworten vor.',[-310,255,0]],
-  ['Termin-Assistent','Termine und Fristen im Blick.',[-345,130,0]],
-  ['Buchhaltungs-Assistent','Sortiert Belege und Rechnungen für den Steuerberater vor.',[-320,-110,0]]]},
- {name:'Robotics',pos:[200,60,-15],agenten:[
-  ['Haushaltsroboter','Passende Roboter für Haus und Garten.',[310,255,0]],
-  ['Industrieroboter','Roboter und Cobots für Betriebe.',[345,130,0]],
-  ['Beratung und Auswahl','Welcher Roboter passt, inklusive Fördermitteln.',[320,-110,0]]]},
+ {name:'Büro',pos:[-150,25,15],agenten:[
+  ['E-Mail-Assistent','Sortiert Ihr Postfach und bereitet Antworten vor.',[-300,275,0]],
+  ['Termin-Assistent','Termine und Fristen im Blick.',[-300,125,0]],
+  ['Buchhaltungs-Assistent','Sortiert Belege und Rechnungen für den Steuerberater vor.',[-300,-55,0]]]},
+ {name:'Robotics',pos:[150,25,-15],agenten:[
+  ['Haushaltsroboter','Passende Roboter für Haus und Garten.',[300,275,0]],
+  ['Industrieroboter','Roboter und Cobots für Betriebe.',[300,125,0]],
+  ['Beratung und Auswahl','Welcher Roboter passt, inklusive Fördermitteln.',[300,-55,0]]]},
  {name:'Überblick',pos:[0,-195,10],agenten:[
   ['Daten-Automation','Überträgt Daten und bereitet Ihre Zahlen auf.',[-190,-345,0]],
   ['Firmen-Wissensbasis','Bündelt Ihr Firmenwissen und beantwortet Fragen.',[190,-345,0]]]}]};
