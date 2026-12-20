@@ -89,9 +89,13 @@ footer{border-top:1px solid var(--line);padding:40px 0;font-size:.9rem;color:var
 .foot nav{display:flex;gap:20px;flex-wrap:wrap}
 .foot a{color:var(--muted);text-decoration:none}
 .foot a:hover{color:var(--accent)}
-.social{display:flex;gap:16px;align-items:center}
-.social a{display:inline-flex;padding:4px}
-.social svg{display:block}
+.social{display:flex;gap:14px;align-items:center}
+.social a{--b:var(--accent);display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;padding:0;border-radius:50%;background:var(--accent);color:var(--on-accent);transition:background .2s,color .2s,box-shadow .2s,transform .2s}
+.social svg{display:block;width:24px;height:24px}
+.social a.s-fb{--b:#1877F2}.social a.s-ig{--b:#E1306C}.social a.s-tt{--b:#FE2C55}
+.social a:hover,.social a:focus-visible{background:var(--b);color:#fff;box-shadow:0 0 0 4px color-mix(in srgb,var(--b) 28%,transparent),0 0 20px color-mix(in srgb,var(--b) 55%,transparent);transform:translateY(-2px)}
+.social a:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+@media (max-width:600px){.social{gap:16px}.social a{width:52px;height:52px}}
 .draft{background:var(--accent);color:var(--on-accent);text-align:center;font-size:.82rem;font-weight:600;padding:6px}
 .page{padding-top:72px;padding-bottom:72px}.page>*{max-width:760px}.page h2{font-size:1.1rem;margin:28px 0 6px}
 .ph{color:var(--accent);font-weight:600}
