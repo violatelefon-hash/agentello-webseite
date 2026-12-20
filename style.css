@@ -89,7 +89,9 @@ footer{border-top:1px solid var(--line);padding:40px 0;font-size:.9rem;color:var
 .foot nav{display:flex;gap:20px;flex-wrap:wrap}
 .foot a{color:var(--muted);text-decoration:none}
 .foot a:hover{color:var(--accent)}
-.social a{opacity:.5}
+.social{display:flex;gap:16px;align-items:center}
+.social a{display:inline-flex;padding:4px}
+.social svg{display:block}
 .draft{background:var(--accent);color:var(--on-accent);text-align:center;font-size:.82rem;font-weight:600;padding:6px}
 .page{padding-top:72px;padding-bottom:72px}.page>*{max-width:760px}.page h2{font-size:1.1rem;margin:28px 0 6px}
 .ph{color:var(--accent);font-weight:600}
