@@ -48,7 +48,7 @@ header nav.on{display:flex}header nav a{font-size:18px;padding:13px 0}}
 </style>
 <header><div class="in">
 <a href="index.html" aria-label="Agentello, Startseite"><img class="ld" src="logo.svg" alt="Agentello KI-Agentur" width="236" height="64" style="width:auto"><img class="ll" src="logo-hell.svg" alt="Agentello KI-Agentur" width="236" height="64" style="width:auto"></a>
-<nav id="nav"><a href="index.html#rechner">Rechner</a><a href="index.html#preise">Preise</a><a href="index.html#ich">Über mich</a><ul class="lm" aria-label="Sprache"><li><button type="button" lang="de" aria-current="true"><span>Deutsch</span></button></li><li><button type="button" lang="en" disabled><span>English</span><small lang="de">folgt</small></button></li><li><button type="button" lang="it" disabled><span>Italiano</span><small lang="de">folgt</small></button></li><li><button type="button" lang="fr" disabled><span>Français</span><small lang="de">folgt</small></button></li></ul></nav>
+<nav id="nav"><a href="index.html#rechner">Rechner</a><a href="index.html#preise">Preise</a><a href="index.html#ablauf">Ablauf</a><a href="index.html#ich">Über mich</a><a href="index.html#fragen">Fragen</a><a href="index.html#kontakt">Kontakt</a><ul class="lm" aria-label="Sprache"><li><button type="button" lang="de" aria-current="true"><span>Deutsch</span></button></li><li><button type="button" lang="en" disabled><span>English</span><small lang="de">folgt</small></button></li><li><button type="button" lang="it" disabled><span>Italiano</span><small lang="de">folgt</small></button></li><li><button type="button" lang="fr" disabled><span>Français</span><small lang="de">folgt</small></button></li></ul></nav>
 <a class="btn" href="index.html#kontakt">Anfragen</a>
 <div id="sp"><button id="sb" type="button" aria-label="Sprache: Deutsch" aria-expanded="false" aria-controls="sl">DE<svg width="12" height="8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.500 1.500L6 6l4.500-4.500"/></svg></button><ul id="sl" hidden><li><button type="button" lang="de" aria-current="true"><span>Deutsch</span></button></li><li><button type="button" lang="en" disabled><span>English</span><small lang="de">folgt</small></button></li><li><button type="button" lang="it" disabled><span>Italiano</span><small lang="de">folgt</small></button></li><li><button type="button" lang="fr" disabled><span>Français</span><small lang="de">folgt</small></button></li></ul></div>
 <button id="th" aria-label="Hell oder dunkel anzeigen"><svg class="ld" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="4"/><path d="M11 1.5v2M11 18.500v2M1.500 11h2M18.500 11h2M4.300 4.300l1.400 1.400M16.300 16.300l1.400 1.400M4.300 17.700l1.400-1.400M16.300 5.700l1.400-1.400"/></svg><svg class="ll" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 13A8.500 8.500 0 0 1 9 3a8.500 8.500 0 1 0 10 10z"/></svg></button>
@@ -56,6 +56,7 @@ header nav.on{display:flex}header nav a{font-size:18px;padding:13px 0}}
 </div></header>
 
 <style>
+.ei{font-size:15px;font-weight:600;color:var(--soft);margin-top:22px;line-height:1.2}.ei+.pr{margin-top:2px}
 .mini{display:block;width:100%;height:auto;mix-blend-mode:lighten;-webkit-mask:linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000),linear-gradient(#0000,#000 3%,#000 95%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000) intersect,linear-gradient(#0000,#000 3%,#000 95%,#0000)}[data-theme=light] .mini{mix-blend-mode:multiply}
 .hero{padding:0}.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:28px;min-height:min(640px,calc(100vh - 60px))}.hero h1{font-size:clamp(34px,3.3vw,42px)}.hero .lead{font-size:clamp(17px,1.5vw,20px)}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.pr{font-size:40px;font-weight:750;letter-spacing:-.03em;margin-top:22px;line-height:1.15;color:var(--goldt)}.pr small{color:var(--ink);font-size:18px;font-weight:600;letter-spacing:0}.mo{font-size:18px;font-weight:600}
@@ -68,8 +69,8 @@ footer{border-top:1px solid var(--line);padding:10px 0}footer .so{display:flex;g
 <main id="top">
 <section class="hero"><div class="in"><div>
 <h1>Büro, <span style="display:block;color:var(--v)">Entlastung für den ganzen Büroalltag</span></h1>
-<p class="lead">Mails, Termine, Belege: Drei Aufgaben laufen mit KI, und Ihr Firmenwissen liegt an einem Ort.</p>
-<p class="pr"><small>ab</small> 1.999 €</p><p class="mo">+ 249 € im Monat</p>
+<p class="lead">Mails, Termine und Belege kommen vorbereitet bei Ihnen an, Sie prüfen und geben frei. Drei Aufgaben laufen mit KI, und Ihr Firmenwissen liegt an einem Ort.</p>
+<p class="ei">einmalig</p><p class="pr"><small>ab</small> 1.999 €</p><p class="mo">+ 249 € im Monat</p>
 <div class="cta"><a class="btn" href="index.html#kontakt">KI-Check anfragen</a></div>
 </div><div><img class="mini ld" src="buero-dunkel.jpg" width="1200" height="1000" alt="Miniatur eines Büros mit Schreibtisch und Wandkalender"><img class="mini ll" src="buero-hell.jpg" width="1200" height="1000" alt="Miniatur eines Büros mit Schreibtisch und Wandkalender"></div></div></section>
 
@@ -88,8 +89,8 @@ footer{border-top:1px solid var(--line);padding:10px 0}footer .so{display:flex;g
 <li><h3>Firmenwissen an einem Ort</h3><p>Die KI beantwortet Fragen aus Ihren Unterlagen und zeigt die Quelle dazu.</p></li>
 <li><h3>Betreuung bis zu 3 Stunden im Monat</h3><p>Für Fragen, Anpassungen und Fehler.</p></li>
 <li><h3>Jeden Monat ein persönliches Gespräch mit mir</h3><p>Ein fester Termin für Ihre Fragen, vor Ort oder per Video.</p></li>
-<li><h3>Nichts geht raus ohne Ihre Freigabe</h3><p>Die KI bereitet vor. Sie entscheiden, was verschickt wird.</p></li>
-<li><h3>Alles bleibt in Ihrer Hand</h3><p>Konten und Daten gehören Ihnen, auch wenn wir einmal nicht mehr zusammenarbeiten.</p></li>
+<li><h3>Nichts geht raus ohne Ihre Freigabe</h3><p>Die KI bereitet vor. Sie entscheiden, was verschickt wird. Jede Mail bleibt erhalten. Gelöscht oder verschickt wird nichts ohne Ihre Freigabe.</p></li>
+<li><h3>Alles bleibt in Ihrer Hand</h3><p>Konten und Daten gehören Ihnen, auch wenn wir einmal nicht mehr zusammenarbeiten. Sie sehen, was die KI macht, und können sie jederzeit stoppen.</p></li>
 </ul>
 <p class="small" style="margin-top:26px;max-width:85ch">„Ab“ heißt: Der genaue Festpreis richtet sich nach Größe und Aufwand und steht nach dem KI-Check fest.<br>Die Betreuung läuft mindestens 6 Monate, danach können Sie monatlich kündigen.<br>Alle Preise sind Gesamtpreise für meine Leistung. Als Kleinunternehmer nach § 19 UStG berechne ich keine Umsatzsteuer.<br>Die Kosten für die KI-Programme kommen dazu, Sie zahlen sie direkt beim Anbieter.</p></div></section>
 

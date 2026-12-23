@@ -48,7 +48,7 @@ header nav.on{display:flex}header nav a{font-size:18px;padding:13px 0}}
 </style>
 <header><div class="in">
 <a href="#top" aria-label="Agentello, Startseite"><img class="ld" src="logo.svg" alt="Agentello KI-Agentur" width="236" height="64" style="width:auto"><img class="ll" src="logo-hell.svg" alt="Agentello KI-Agentur" width="236" height="64" style="width:auto"></a>
-<nav id="nav"><a href="#rechner">Rechner</a><a href="#preise">Preise</a><a href="#ich">Über mich</a><ul class="lm" aria-label="Sprache"><li><button type="button" lang="de" aria-current="true"><span>Deutsch</span></button></li><li><button type="button" lang="en" disabled><span>English</span><small lang="de">folgt</small></button></li><li><button type="button" lang="it" disabled><span>Italiano</span><small lang="de">folgt</small></button></li><li><button type="button" lang="fr" disabled><span>Français</span><small lang="de">folgt</small></button></li></ul></nav>
+<nav id="nav"><a href="#rechner">Rechner</a><a href="#preise">Preise</a><a href="#ablauf">Ablauf</a><a href="#ich">Über mich</a><a href="#fragen">Fragen</a><a href="#kontakt">Kontakt</a><ul class="lm" aria-label="Sprache"><li><button type="button" lang="de" aria-current="true"><span>Deutsch</span></button></li><li><button type="button" lang="en" disabled><span>English</span><small lang="de">folgt</small></button></li><li><button type="button" lang="it" disabled><span>Italiano</span><small lang="de">folgt</small></button></li><li><button type="button" lang="fr" disabled><span>Français</span><small lang="de">folgt</small></button></li></ul></nav>
 <a class="btn" href="#kontakt">Anfragen</a>
 <div id="sp"><button id="sb" type="button" aria-label="Sprache: Deutsch" aria-expanded="false" aria-controls="sl">DE<svg width="12" height="8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.500 1.500L6 6l4.500-4.500"/></svg></button><ul id="sl" hidden><li><button type="button" lang="de" aria-current="true"><span>Deutsch</span></button></li><li><button type="button" lang="en" disabled><span>English</span><small lang="de">folgt</small></button></li><li><button type="button" lang="it" disabled><span>Italiano</span><small lang="de">folgt</small></button></li><li><button type="button" lang="fr" disabled><span>Français</span><small lang="de">folgt</small></button></li></ul></div>
 <button id="th" aria-label="Hell oder dunkel anzeigen"><svg class="ld" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="4"/><path d="M11 1.5v2M11 18.500v2M1.500 11h2M18.500 11h2M4.300 4.300l1.400 1.400M16.300 16.300l1.400 1.400M4.300 17.700l1.400-1.400M16.300 5.700l1.400-1.400"/></svg><svg class="ll" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 13A8.500 8.500 0 0 1 9 3a8.500 8.500 0 1 0 10 10z"/></svg></button>
@@ -103,7 +103,8 @@ header nav.on{display:flex}header nav a{font-size:18px;padding:13px 0}}
 </style>
 <section id="hilfe"><div class="in">
 <h2>Wobei die KI Ihnen helfen kann</h2>
-<p class="lead">Aufgaben, die jeden Tag wiederkommen, bereitet die KI für Sie vor. Sie prüfen und entscheiden.</p>
+<p class="lead">Aufgaben, die jeden Tag wiederkommen, bereitet die KI für Sie vor. Sie prüfen und entscheiden. Je nach Betrieb spart das bis zu zwei Stunden pro Woche. Das ist eine Schätzung, kein Versprechen.</p>
+<p class="lead" style="color:var(--ink);font-weight:600;margin-top:10px">Sie machen alles allein und abends noch das Büro? Genau dafür gibt es Agentello.</p>
 <div class="tabs" role="tablist" aria-label="Aufgaben im Büro"></div>
 <div class="tp" id="tp" role="tabpanel"></div>
 </div></section>
@@ -143,7 +144,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 <style>
 .pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
 .pk article{background:var(--panel);border-radius:14px;padding:26px 22px;display:flex;flex-direction:column}.pk .top{box-shadow:0 0 0 2px var(--gold)}
-.pk .pr{font-size:34px;font-weight:750;letter-spacing:-.03em;margin-top:10px;line-height:1.15;color:var(--goldt)}.pk .pr small{color:var(--ink);font-size:17px;font-weight:600;letter-spacing:0}.pk .mo{font-size:16px;font-weight:600;min-height:25px}
+.pk .ei{font-size:14px;font-weight:600;line-height:1.2;color:var(--soft);margin-top:14px}.pk .ei+.pr{margin-top:2px}.pk .pr{font-size:34px;font-weight:750;letter-spacing:-.03em;margin-top:10px;line-height:1.15;color:var(--goldt)}.pk .pr small{color:var(--ink);font-size:17px;font-weight:600;letter-spacing:0}.pk .mo{font-size:16px;font-weight:600;min-height:25px}
 .pk ul{padding:0;list-style:none;margin:18px 0 24px;font-size:16px}.pk li{padding:8px 0;border-top:1px solid var(--line)}.pk .btn{margin-top:auto;padding:0 10px;box-shadow:inset 0 0 0 1.5px var(--gold)}
 .pk .d{font-size:16px;line-height:1.55;min-height:4.65em;margin-top:6px;color:var(--soft)}.pk .pd{min-height:calc(4.65em - 25px)}.pk .pp{color:var(--goldt)}.pk .pk5{font-size:14px;line-height:1.3;color:var(--soft);min-height:36px}.pk .pk5+ul{margin-top:7px}@media(max-width:600px){.pk .pd{min-height:0}}.tag{font-size:14px;font-weight:650;color:var(--goldt)}
 @media(max-width:1040px){.pk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.pk{grid-template-columns:minmax(0,1fr)}.pk .d{min-height:0}}
@@ -152,10 +153,10 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 <h2>Pakete und Preise</h2>
 <p class="lead">Sie starten mit dem KI-Check. Danach bekommen Sie einen Festpreis für das Paket, das zu Ihrem Unternehmen passt.</p>
 <div class="pk">
-<article><h3>KI-Check</h3><p class="d pd">Wir finden heraus, wo KI bei Ihnen Zeit spart.</p><p class="mo pp">Pilotpreis</p><p class="pr">199 €</p><p class="pk5">Für die ersten fünf Kunden, danach 499 €</p><ul><li>Ein Tag vor Ort</li><li>Analyse Ihrer Abläufe</li><li>Klarer Plan mit Festpreis</li></ul><a class="btn b" href="#kontakt">KI-Check anfragen</a></article>
-<article><h3>Start</h3><p class="d">Für den Einstieg: eine Aufgabe, zum Beispiel Ihre E‑Mails.</p><p class="pr"><small>ab</small> 699 €</p><p class="mo">+ 99 € im Monat</p><ul><li>Eine Aufgabe, fertig eingerichtet</li><li>Ihr eigenes Dashboard</li><li>Persönliche Einweisung</li><li>Kleine Betreuung, bis zu 1 Stunde im Monat</li></ul><a class="btn b" href="start.html">Start ansehen</a></article>
-<article class="top"><h3>Büro <span class="tag">Empfohlen</span></h3><p class="d">Für den ganzen Büroalltag: Mails, Termine, Belege.</p><p class="pr"><small>ab</small> 1.999 €</p><p class="mo">+ 249 € im Monat</p><ul><li>Alles aus Start</li><li>Drei Aufgaben, fertig eingerichtet</li><li>Firmenwissen an einem Ort</li><li>Betreuung bis zu 3 Stunden im Monat</li><li>Jeden Monat ein persönliches Gespräch<br>mit mir</li></ul><a class="btn b" href="buero.html">Büro ansehen</a></article>
-<article><h3>Komplett</h3><p class="d">Für Unternehmen mit mehreren Leuten im Büro.</p><p class="pr"><small>ab</small> 3.999 €</p><p class="mo">+ 499 € im Monat</p><ul><li>Alles aus Büro</li><li>Bis zu fünf Aufgaben</li><li>Schulung für Ihr Team</li><li>Betreuung bis zu 6 Stunden im Monat</li><li>Vorrangiger Service</li><li>Jedes Quartal ein Check: Wir verbessern, was läuft, und richten bei Bedarf Neues ein</li></ul><a class="btn b" href="komplett.html">Komplett ansehen</a></article>
+<article><h3>KI-Check</h3><p class="d pd">Ich finde heraus, wo KI bei Ihnen Zeit spart.</p><p class="mo pp">Pilotpreis</p><p class="pr">199 €</p><p class="pk5">Für die ersten fünf Kunden, danach 499 €</p><ul><li>Ein Tag vor Ort</li><li>Analyse Ihrer Abläufe</li><li>Klarer Plan mit Festpreis</li><li>Wird angerechnet, wenn Sie innerhalb von 4 Wochen ein Paket buchen</li></ul><a class="btn b" href="ki-check.html">KI-Check ansehen</a></article>
+<article><h3>Start</h3><p class="d">Ihr Posteingang wird sortiert, Wichtiges steht oben, Antworten liegen als Entwurf bereit.</p><p class="ei">einmalig</p><p class="pr"><small>ab</small> 699 €</p><p class="mo">+ 99 € im Monat</p><ul><li>Eine Aufgabe, fertig eingerichtet</li><li>Ihr eigenes Dashboard</li><li>Persönliche Einweisung</li><li>Kleine Betreuung, bis zu 1 Stunde im Monat</li></ul><a class="btn b" href="start.html">Start ansehen</a></article>
+<article class="top"><h3>Büro <span class="tag">Empfohlen</span></h3><p class="d">Mails, Termine und Belege kommen vorbereitet bei Ihnen an. Sie prüfen und geben frei.</p><p class="ei">einmalig</p><p class="pr"><small>ab</small> 1.999 €</p><p class="mo">+ 249 € im Monat</p><ul><li>Alles aus Start</li><li>Drei Aufgaben, fertig eingerichtet</li><li>Firmenwissen an einem Ort</li><li>Betreuung bis zu 3 Stunden im Monat</li><li>Jeden Monat ein persönliches Gespräch<br>mit mir</li></ul><a class="btn b" href="buero.html">Büro ansehen</a></article>
+<article><h3>Komplett</h3><p class="d">Für mehrere Leute im Büro: Die Fleißarbeit wird vorbereitet, Ihr Team nutzt die KI sicher.</p><p class="ei">einmalig</p><p class="pr"><small>ab</small> 3.999 €</p><p class="mo">+ 499 € im Monat</p><ul><li>Alles aus Büro</li><li>Bis zu fünf Aufgaben</li><li>Schulung für Ihr Team</li><li>Betreuung bis zu 6 Stunden im Monat</li><li>Vorrangiger Service</li><li>Jedes Quartal ein Check: Ich verbessere, was läuft, und richte bei Bedarf Neues ein</li></ul><a class="btn b" href="komplett.html">Komplett ansehen</a></article>
 </div>
 <p class="small" style="margin-top:20px;max-width:85ch">„Ab“ heißt: Der genaue Festpreis richtet sich nach Größe und Aufwand. <br>Die Betreuung läuft mindestens 6 Monate, danach können Sie monatlich kündigen.<br>Alle Preise sind Gesamtpreise für meine Leistung. Als Kleinunternehmer nach § 19 UStG berechne ich keine Umsatzsteuer.<br>Die Kosten für die KI-Programme kommen dazu, Sie zahlen sie direkt beim Anbieter.</p>
 </div></section>
@@ -170,14 +171,14 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 <h2>So arbeiten wir zusammen</h2>
 <ol class="steps">
 <li><h3>KI-Check</h3><p>Ich komme einen Tag zu Ihnen. Wir schauen, wo Ihnen KI‑Agenten helfen können.</p></li>
-<li><h3>Erste Aufgabe</h3><p>Wir richten eine Aufgabe ein und testen sie im Alltag. Sie prüfen jedes Ergebnis.</p></li>
+<li><h3>Erste Aufgabe</h3><p>Ich richte eine Aufgabe ein und teste sie mit Ihnen im Alltag. Sie prüfen jedes Ergebnis.</p></li>
 <li><h3>Einweisung</h3><p>Alles läuft in Ihren eigenen Konten. Ihr Team lernt es verständlich und ohne Vorwissen.</p></li>
 <li><h3>Betreuung</h3><p>Ich kümmere mich darum, dass es läuft, passe Regeln an und zeige Ihnen jeden Monat, was es gebracht hat.</p></li>
 </ol>
 <div class="trust">
-<div><h3>Nichts geht raus ohne Ihre Freigabe</h3><p>Die KI bereitet vor. Sie entscheiden, was verschickt wird.</p></div>
-<div><h3>Alles bleibt in Ihrer Hand</h3><p>Konten und Daten gehören Ihnen, auch wenn wir einmal nicht mehr zusammenarbeiten.</p></div>
-<div><h3>Datenschutz zuerst</h3><p>Wir legen gemeinsam fest, welche Daten wohin fließen. Die KI erhält nur das Nötigste.</p></div>
+<div><h3>Nichts geht raus ohne Ihre Freigabe</h3><p>Die KI bereitet vor. Sie entscheiden, was verschickt wird. Jede Mail bleibt erhalten. Gelöscht oder verschickt wird nichts ohne Ihre Freigabe.</p></div>
+<div><h3>Alles bleibt in Ihrer Hand</h3><p>Konten und Daten gehören Ihnen, auch wenn wir einmal nicht mehr zusammenarbeiten. Sie sehen, was die KI macht, und können sie jederzeit stoppen.</p></div>
+<div><h3>Datenschutz zuerst</h3><p>Ihre Daten bleiben in Ihren eigenen Konten. Bevor etwas eingerichtet wird, legen wir gemeinsam fest, welche Daten wohin fließen. Die KI erhält nur das Nötigste.</p></div>
 </div></div></section>
 
 <style>
@@ -188,7 +189,9 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 <section id="ich"><div class="in me">
 <img src="michel.jpg" alt="Michél Viola" width="300" height="335">
 <div><h2>Michél Viola, Ihr Ansprechpartner</h2>
-<p class="lead">Ich war 13 Jahre selbstständig und weiß, wie viel Zeit Büro und E‑Mails neben der eigentlichen Arbeit kosten. Ich wäre froh gewesen, wenn ich damals schon so eine Hilfe gehabt hätte. Heute richte ich KI so ein, dass sie Ihnen einen Teil dieser Arbeit abnimmt.</p></div>
+<p class="lead">Ich war 13 Jahre selbstständig und weiß, wie viel Zeit Büro und E‑Mails neben der eigentlichen Arbeit kosten. Ich wäre froh gewesen, wenn ich damals schon so eine Hilfe gehabt hätte. Heute richte ich KI so ein, dass sie Ihnen einen Teil dieser Arbeit abnimmt.</p>
+<p class="lead">Ich komme persönlich zu Ihnen, rund um Philippsburg, und richte alles bei Ihnen vor Ort ein. Ich sage Ihnen auch ehrlich, wo sich KI für Ihren Betrieb nicht lohnt. Dann lassen wir es.</p>
+<p class="lead">Als Kunde haben Sie mich direkt am Telefon, kein Callcenter.</p></div>
 </div></section>
 
 <style>
@@ -204,6 +207,7 @@ summary::after{content:"";position:absolute;right:8px;top:27px;width:10px;height
 <details><summary>Muss ich mich mit KI auskennen?</summary><p>Nein. Ich richte alles fertig ein und erkläre es Ihnen und Ihrem Team verständlich, ohne Vorwissen.</p></details>
 <details><summary>Verschickt die KI Mails von allein?</summary><p>Nein, so richte ich es ein. Die KI schreibt Entwürfe, verschickt wird, was Sie freigeben.</p></details>
 <details><summary>Was kostet es außer dem Paketpreis?</summary><p>Die KI‑Programme. Sie zahlen sie direkt beim Anbieter und behalten so die volle Kontrolle. Was das bei Ihnen ungefähr kostet, sage ich Ihnen im KI‑Check.</p></details>
+<details><summary>Wo liegen meine Daten, und welche KI liest mit?</summary><p>Ihre Daten bleiben in Ihren eigenen Konten, zum Beispiel in Ihrem Mail-Postfach. Damit die KI eine Mail sortieren oder beantworten kann, muss sie diese lesen. Welcher KI-Anbieter das übernimmt, hängt von Ihrem Betrieb ab. Das legen wir vor dem Start gemeinsam fest, und ich erkläre es Ihnen verständlich.</p></details>
 <details><summary>Und wenn ich aufhören will?</summary><p>Alle Konten laufen auf Ihren Namen. Sie behalten den Zugriff auf Ihre Konten und Daten. Die Betreuung läuft mindestens 6 Monate, danach können Sie monatlich kündigen.</p></details>
 <details><summary>Was, wenn sich KI bei uns nicht lohnt?</summary><p>Dann sage ich Ihnen das. Im KI-Check wird jeder Ablauf eingeordnet: Was bringt viel, was kommt später, was lohnt sich nicht.</p></details>
 </div></div>
@@ -227,7 +231,7 @@ footer{border-top:1px solid var(--line);padding:10px 0}footer .so{display:flex;g
 <input type="text" name="_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
 <div class="w"><button class="btn">Anfrage senden</button><p id="msg" role="status" style="margin-top:14px"></p></div>
 </form></div></section>
-<section id="roboter"><div class="in"><div class="rob"><div class="rbild"><img class="mini ld" src="robotik-dunkel.jpg" srcset="robotik-dunkel-klein.jpg 760w, robotik-dunkel.jpg 900w" sizes="(max-width:700px) 90vw, 340px" width="900" height="675" loading="lazy" alt="Miniatur: humanoider Roboter packt eine Kiste, daneben Reinigungsroboter und Transportroboter"><img class="mini ll" src="robotik-hell.jpg" srcset="robotik-hell-klein.jpg 760w, robotik-hell.jpg 900w" sizes="(max-width:700px) 90vw, 340px" width="900" height="675" loading="lazy" alt="Miniatur: humanoider Roboter packt eine Kiste, daneben Reinigungsroboter und Transportroboter"></div><div><h3>Auch Roboter sind ein Thema?</h3><p>Ich berate Sie zu Reinigungsrobotern, Transportrobotern, Roboterarmen und humanoiden Robotern und vermittle passende Geräte von Herstellern und Partnern.</p></div><a class="btn b" style="box-shadow:inset 0 0 0 1.5px var(--gold)" href="robotics.html">Robotics ansehen</a></div></div></section>
+<section id="roboter"><div class="in"><div class="rob"><div class="rbild"><img class="mini ld" src="robotik-dunkel.jpg" srcset="robotik-dunkel-klein.jpg 760w, robotik-dunkel.jpg 900w" sizes="(max-width:700px) 90vw, 340px" width="900" height="675" loading="lazy" alt="Miniatur: humanoider Roboter packt eine Kiste, daneben Reinigungsroboter und Transportroboter"><img class="mini ll" src="robotik-hell.jpg" srcset="robotik-hell-klein.jpg 760w, robotik-hell.jpg 900w" sizes="(max-width:700px) 90vw, 340px" width="900" height="675" loading="lazy" alt="Miniatur: humanoider Roboter packt eine Kiste, daneben Reinigungsroboter und Transportroboter"></div><div><h3>Zusätzlich: Roboter</h3><p>Mein Schwerpunkt ist KI fürs Büro. Zu Robotern berate ich Sie auf Anfrage: zu Reinigungsrobotern, Transportrobotern, Roboterarmen und humanoiden Robotern und vermittle passende Geräte von Herstellern und Partnern.</p></div><a class="btn b" style="box-shadow:inset 0 0 0 1.5px var(--gold)" href="robotics.html">Robotics ansehen</a></div></div></section>
 </main>
 <dialog id="fe" class="fe" aria-labelledby="feh"></dialog>
 <footer><div class="in"><img class="ld" src="logo.svg" alt="Agentello KI-Agentur"><img class="ll" src="logo-hell.svg" alt="Agentello KI-Agentur"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><span class="so"><a href="https://www.facebook.com/Agentello" target="_blank" rel="noopener" aria-label="Agentello auf Facebook" title="Facebook"><img src="social-facebook.svg" alt=""></a><a href="https://www.instagram.com/agentello" target="_blank" rel="noopener" aria-label="Agentello auf Instagram" title="Instagram"><img src="social-instagram.svg" alt=""></a><a href="https://www.tiktok.com/@agentello" target="_blank" rel="noopener" aria-label="Agentello auf TikTok" title="TikTok"><img src="social-tiktok.svg" alt=""></a></span></div></footer>
