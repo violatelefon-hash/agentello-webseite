@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KI-News – Agentello</title>
+<!--kopf--><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="canonical" href="https://agentello.de/ki-news.html"><meta property="og:type" content="website"><meta property="og:locale" content="de_DE"><meta property="og:site_name" content="Agentello"><meta property="og:url" content="https://agentello.de/ki-news.html"><meta property="og:title" content="KI-News – Agentello"><meta property="og:description" content="Die wichtigsten KI-Themen der Woche, jeweils mit Link zum Video."><meta property="og:image" content="https://agentello.de/vorschau.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><!--/kopf-->
+
+
+<meta name="description" content="Die wichtigsten KI-Themen der Woche, jeweils mit Link zum Video.">
+<style>
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#161617;--ink:#F5F5F7;--v:#A27BFF;--on:#161617;--hov:#F5F5F7;--honn:#161617;--soft:#b9b8c2;--panel:#212125;--alt:#161617;--chip:#33333a;--line:#3a3a42;--bd:#6d6b78;--gold:#E6BC5C;--goldt:#E6BC5C;--goldk:#E6BC5C;}
+:root[data-theme=light]{color-scheme:light;--bg:#FFFFFF;--ink:#1B1B1F;--v:#7C3AED;--on:#FFFFFF;--hov:#1B1B1F;--honn:#FFFFFF;--soft:#55535f;--panel:#F3F0FA;--alt:#FFFFFF;--chip:#E4DDF5;--line:#d8d3e6;--bd:#85818f;--gold:#D4A236;--goldt:#B47E12;--goldk:#946400;}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}h1,h2{font-weight:700;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px)}h3{font-size:20px;line-height:1.3;font-weight:650}
+.in{max-width:1200px;margin:auto;padding-inline:clamp(18px,4vw,40px)}section{padding-block:clamp(60px,8vw,112px)}
+.lead{color:var(--soft);font-size:18px;max-width:60ch;margin-top:16px}.small{font-size:14px;color:var(--soft)}a{color:var(--v)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:0;border-radius:10px;background:var(--v);color:var(--on);font:650 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--hov);color:var(--honn)}.btn.b{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--bd)}.btn.b:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+:focus-visible{outline:3px solid var(--v);outline-offset:3px}img{max-width:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>{let t='';try{t=localStorage.getItem('farbe')||''}catch(e){}document.documentElement.dataset.theme=t||'light'}</script>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+[data-theme=light] .ld,html:not([data-theme=light]) .ll{display:none!important}
+#th{display:grid;place-items:center;width:44px;height:44px;flex:none;background:none;border:0;border-radius:10px;color:var(--ink);cursor:pointer}#th:hover{background:var(--panel)}
+header .in{display:flex;align-items:center;gap:22px;height:60px;max-width:none;padding-left:calc(max(0px,(100% - 1200px)/2) + clamp(18px,4vw,40px));padding-right:14px}
+header img{height:50px;display:block}header nav{margin-left:auto;display:flex;gap:26px}
+header nav a{color:var(--ink);text-decoration:none;font-size:16px;padding:10px 0}header nav a:hover{color:var(--v)}
+header .btn{min-height:40px;padding:0 16px}#mb,.lm{display:none}
+#sp{position:relative;margin-right:-14px}#sb{display:flex;align-items:center;gap:6px;height:44px;padding:0 10px;background:none;border:0;border-radius:10px;color:var(--ink);font:500 16px Inter,sans-serif;cursor:pointer}#sb:hover{background:var(--panel)}
+#sl{position:absolute;top:50px;right:0;min-width:190px;margin:0;padding:6px;list-style:none;background:var(--panel);border:1px solid var(--line);border-radius:12px}#sl[hidden]{display:none}
+#sl button,.lm button{display:flex;justify-content:space-between;align-items:center;gap:14px;width:100%;min-height:44px;padding:0 12px;background:none;border:0;border-radius:8px;color:var(--ink);font:16px Inter,sans-serif;text-align:left}#sl [aria-current],.lm [aria-current]{color:var(--v);font-weight:650}#sl :disabled,.lm :disabled{color:var(--soft)}#sl small,.lm small{font-size:14px}
+@media(max-width:960px){header .in{gap:6px;height:60px;padding-right:8px}header img{height:44px}#sp{display:none}.lm{display:block;list-style:none;margin:10px 0 0;padding:10px 0 0;border-top:1px solid var(--line)}.lm button{padding:0}header .btn{margin-left:auto;padding:0 15px}
+#mb{display:grid;place-items:center;width:44px;height:44px;background:none;border:0;color:var(--ink);cursor:pointer}
+header nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--panel);flex-direction:column;gap:0;padding:8px 18px 16px;border-bottom:1px solid var(--line)}
+header nav.on{display:flex}header nav a{font-size:18px;padding:13px 0}}@media(min-width:961px){header nav a{white-space:nowrap}}@media(min-width:961px) and (max-width:1099px){header .in{gap:12px}header nav{gap:clamp(10px,1.6vw,18px)}header nav a{font-size:15px}header img{height:42px}header .btn{padding:0 12px;font-size:15px}}
+</style>
+<header><div class="in">
+<a href="index.html" aria-label="Agentello, Startseite"><img class="ld" src="logo.svg" alt="Agentello KI-Agentur" width="236" height="64" style="width:auto"><img class="ll" src="logo-hell.svg" alt="Agentello KI-Agentur" width="236" height="64" style="width:auto"></a>
+<nav id="nav"><a href="index.html#rechner">Rechner</a><a href="index.html#preise">Preise</a><a href="index.html#ablauf">Ablauf</a><a href="index.html#ich">Über mich</a><a href="ki-news.html" aria-current="page">KI-News</a><a href="index.html#fragen">Fragen</a><a href="index.html#kontakt">Kontakt</a><ul class="lm" aria-label="Sprache"><li><button type="button" lang="de" aria-current="true"><span>Deutsch</span></button></li><li><button type="button" lang="en" disabled><span>English</span><small lang="de">folgt</small></button></li><li><button type="button" lang="it" disabled><span>Italiano</span><small lang="de">folgt</small></button></li><li><button type="button" lang="fr" disabled><span>Français</span><small lang="de">folgt</small></button></li></ul></nav>
+<a class="btn" href="index.html#kontakt">Anfragen</a>
+<div id="sp"><button id="sb" type="button" aria-label="Sprache: Deutsch" aria-expanded="false" aria-controls="sl">DE<svg width="12" height="8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.500 1.500L6 6l4.500-4.500"/></svg></button><ul id="sl" hidden><li><button type="button" lang="de" aria-current="true"><span>Deutsch</span></button></li><li><button type="button" lang="en" disabled><span>English</span><small lang="de">folgt</small></button></li><li><button type="button" lang="it" disabled><span>Italiano</span><small lang="de">folgt</small></button></li><li><button type="button" lang="fr" disabled><span>Français</span><small lang="de">folgt</small></button></li></ul></div>
+<button id="th" aria-label="Hell oder dunkel anzeigen"><svg class="ld" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="4"/><path d="M11 1.5v2M11 18.500v2M1.500 11h2M18.500 11h2M4.300 4.300l1.400 1.400M16.300 16.300l1.400 1.400M4.300 17.700l1.400-1.400M16.300 5.700l1.400-1.400"/></svg><svg class="ll" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M19 13A8.500 8.500 0 0 1 9 3a8.500 8.500 0 1 0 10 10z"/></svg></button>
+<button id="mb" aria-label="Menü" aria-expanded="false" aria-controls="nav"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+
+<style>
+.wb{display:block;width:100%;height:auto;-webkit-mask:url(maske.svg) 0 0/100% 100% no-repeat;mask:url(maske.svg) 0 0/100% 100% no-repeat}
+.mini{display:block;width:100%;height:auto;mix-blend-mode:lighten;-webkit-mask:linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000),linear-gradient(#0000,#000 3%,#000 95%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000) intersect,linear-gradient(#0000,#000 3%,#000 95%,#0000)}[data-theme=light] .mini{mix-blend-mode:multiply}
+.hero{padding:0}.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:28px;min-height:min(640px,calc(100vh - 60px))}.hero h1{font-size:clamp(34px,3.3vw,42px)}.hero .lead{font-size:clamp(17px,1.5vw,20px)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.kar{list-style:none;padding:0;margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.kar li{border-top:3px solid var(--gold);padding-top:18px}.kar p{color:var(--soft);font-size:16px;margin-top:6px}.kar .g{color:var(--ink);font-weight:600;margin-top:12px}
+.haus{padding-top:0}.haus .box{background:var(--panel);border-radius:14px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px 40px}.haus h2{font-size:clamp(24px,2.6vw,32px)}.haus ul{padding-left:20px}.haus li{padding:3px 0;color:var(--soft)}.haus li b{color:var(--ink);font-weight:650}.haus li::marker{color:var(--gold)}
+.anz{display:inline-block;vertical-align:middle;margin-left:10px;padding:3px 10px;border:1px solid var(--bd);border-radius:6px;font-size:14px;font-weight:600;letter-spacing:0;line-height:1.4;color:var(--soft)}.werb{margin-top:26px;padding:14px 18px;border-left:3px solid var(--gold);background:var(--panel);border-radius:0 10px 10px 0;max-width:76ch;font-size:16px}.ger{list-style:none;padding:0;margin-top:30px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px}.ger li{background:var(--panel);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}.ger img{width:100%;height:auto;display:block}.ger li>div{padding:20px 18px;display:flex;flex-direction:column;flex:1}.ger h3+p{color:var(--soft);font-size:16px;margin:6px 0 0}.ger .btn{margin-top:auto;padding:0 6px;font-size:15px;box-shadow:inset 0 0 0 1.5px var(--gold)}.ger .btn:hover{box-shadow:inset 0 0 0 1.5px var(--gold)}.ger .small{margin-top:10px;text-align:center}.ger li{grid-column:span 2}.ger li:nth-child(n+4){grid-column:span 3}.ger li:nth-child(n+4) img{aspect-ratio:2/1;object-fit:cover;object-position:50% 18%;background:#fff}@media(max-width:900px){.ger li,.ger li:nth-child(n+4){grid-column:auto}.ger li:nth-child(n+4) img{aspect-ratio:8/5}.ger{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.ger{grid-template-columns:minmax(0,1fr)}}
+.ende{text-align:center}.ende .lead{margin-inline:auto}.ende .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:10px 0}footer .so{display:flex;gap:0;margin-right:-8px}footer .so a{display:grid;place-items:center;width:44px;height:44px;padding:0}footer .so img{width:24px;height:24px;margin:0;object-fit:contain}footer .so a:last-child img{background:#fff;border-radius:7px;padding:4px}footer .in{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center}footer a{color:var(--ink);padding:8px 0}footer img{height:36px;margin-right:auto}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:34px}.kar,.haus .box{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.kopf{padding-block:clamp(40px,5vw,64px) clamp(24px,3vw,36px)}.kopf h1{font-size:clamp(38px,5vw,56px)}
+#woche{padding-top:0;padding-bottom:clamp(44px,5vw,64px)}
+.gross{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);grid-template-rows:auto 1fr;gap:10px clamp(24px,4vw,48px);background:var(--panel);border-radius:14px;padding:clamp(20px,2.6vw,32px)}
+.gkopf{grid-column:2;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 20px}.gkopf h2{font-size:clamp(24px,2.6vw,32px)}.gkopf time{font-weight:600;color:var(--goldk)}
+.gbild{grid-column:1;grid-row:1/3;align-self:center;margin:-10px -14px}.gbild img{aspect-ratio:4/5;object-fit:cover}
+.akt{list-style:none;padding:0}.akt li{padding:16px 0 10px;border-top:1px solid var(--line)}.akt li:first-child{border-top:0}.akt li:last-child{padding-bottom:0}.akt p{color:var(--soft);font-size:16px;margin-top:4px;max-width:62ch}.mt{display:block;font-size:14px;line-height:1.4;color:var(--soft)}.zv{display:inline-block;padding:9px 0;font-weight:600;font-size:16px;text-underline-offset:4px;text-decoration-thickness:1.5px}.zv:hover{color:var(--ink)}
+.hinw{margin-top:22px;max-width:75ch}
+.ende{text-align:center}.ende .lead{margin-inline:auto}.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;justify-content:center}.cta .btn{gap:10px}.cta img{width:20px;height:20px;object-fit:contain}.cta img.tt{background:#fff;border-radius:5px;padding:2px}
+@media(max-width:820px){.gross{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.gkopf,.gbild{grid-column:1;grid-row:auto}.gbild{order:-1;width:210px;margin:-10px auto 0}}
+</style>
+<main id="top">
+<section class="kopf"><div class="in"><h1>KI-News</h1>
+<p class="lead">Die wichtigsten KI-Themen der Woche, jeweils mit Link zum Video.</p></div></section>
+
+<section id="woche"><div class="in"><div class="gross">
+<div class="gkopf"><h2>Diese Woche</h2><time datetime="2026-12-25">Freitag, 25. Dezember 2026</time></div>
+<div class="gbild"><img class="wb" src="ki-news-01-zeitung.jpg" srcset="ki-news-01-zeitung-klein.jpg 780w, ki-news-01-zeitung.jpg 1200w" sizes="(max-width:820px) 200px, 470px" width="1200" height="960" alt="Miniatur: Agentello liest eine Zeitung mit der Überschrift KI-News"></div>
+<ul class="akt">
+<li><div><span class="mt">24. Dezember</span><h3>Niemand ahnt, was 2027 mit KI passiert! Er baut rekursive Superintelligenz - Dr. Richard Socher</h3><p>Ein Gespräch mit dem KI-Forscher Richard Socher, rund eine Stunde lang.</p><a class="zv" href="https://www.youtube.com/watch?v=eoweBWfIiv4" target="_blank" rel="noopener" aria-label="Zum Video von Everlast AI: Niemand ahnt, was 2027 mit KI passiert! Er baut rekursive Superintelligenz - Dr. Richard Socher">Zum Video von Everlast AI&nbsp;<span aria-hidden="true">→</span></a></div></li>
+<li><div><span class="mt">23. Dezember</span><h3>Die meisten verstehen nicht, was 2027 kommt...</h3><p>Ein Ausblick auf das kommende Jahr.</p><a class="zv" href="https://www.youtube.com/watch?v=SSDffLhfRJQ" target="_blank" rel="noopener" aria-label="Zum Video von Jonas Keil: Die meisten verstehen nicht, was 2027 kommt...">Zum Video von Jonas Keil&nbsp;<span aria-hidden="true">→</span></a></div></li>
+<li><div><span class="mt">21. Dezember</span><h3>Kann ChatGPT wirklich Lippen lesen? Ich habe es an mir getestet</h3><p>Ein Selbstversuch: Erkennt die KI, was jemand ohne Ton sagt?</p><a class="zv" href="https://www.youtube.com/watch?v=ABdJVEYMx-Q" target="_blank" rel="noopener" aria-label="Zum Video von Chris Marvin Atsu: Kann ChatGPT wirklich Lippen lesen? Ich habe es an mir getestet">Zum Video von Chris Marvin Atsu&nbsp;<span aria-hidden="true">→</span></a></div></li>
+<li><div><span class="mt">14. Dezember</span><h3>Hör auf zu fragen, ob KI deinen Job nimmt. Stell diese 3 Fragen.</h3><p>Für alle, die wissen möchten, was KI für die eigene Arbeit bedeutet.</p><a class="zv" href="https://www.youtube.com/watch?v=t75BX_vfnBQ" target="_blank" rel="noopener" aria-label="Zum Video von Worth Making: Hör auf zu fragen, ob KI deinen Job nimmt. Stell diese 3 Fragen.">Zum Video von Worth Making&nbsp;<span aria-hidden="true">→</span></a></div></li>
+<li><div><span class="mt">6. November</span><h3>NEO Home Robot, One Year Later : Did It Keep Its Promises?</h3><p>Ein Jahr Haushaltsroboter NEO: Hat er gehalten, was versprochen wurde?</p><a class="zv" href="https://www.youtube.com/watch?v=iyH-MvL_nBQ" target="_blank" rel="noopener" aria-label="Zum Video von AI Unfiltered: NEO Home Robot, One Year Later : Did It Keep Its Promises?">Zum Video von AI Unfiltered&nbsp;<span aria-hidden="true">→</span></a></div></li>
+</ul>
+</div>
+<p class="small hinw">Die Videos stammen von den genannten Kanälen, nicht von Agentello. „Zum Video“ öffnet YouTube.</p>
+</div></section>
+
+<section class="ende" style="padding-top:0"><div class="in"><h2>Sie haben eine Frage dazu?</h2>
+<p class="lead">Schreiben Sie mir. Sie finden Agentello auch auf Facebook, Instagram und TikTok.</p>
+<div class="cta"><a class="btn b" href="https://www.facebook.com/Agentello" target="_blank" rel="noopener"><img src="social-facebook.svg" alt="">Facebook</a><a class="btn b" href="https://www.instagram.com/agentello" target="_blank" rel="noopener"><img src="social-instagram.svg" alt="">Instagram</a><a class="btn b" href="https://www.tiktok.com/@agentello" target="_blank" rel="noopener"><img class="tt" src="social-tiktok.svg" alt="">TikTok</a><a class="btn" href="index.html#kontakt">Kontakt</a></div></div></section>
+</main>
+<footer><div class="in"><img class="ld" src="logo.svg" alt="Agentello KI-Agentur"><img class="ll" src="logo-hell.svg" alt="Agentello KI-Agentur"><a href="ki-news.html">KI-News</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><span class="so"><a href="https://www.facebook.com/Agentello" target="_blank" rel="noopener" aria-label="Agentello auf Facebook" title="Facebook"><img src="social-facebook.svg" alt=""></a><a href="https://www.instagram.com/agentello" target="_blank" rel="noopener" aria-label="Agentello auf Instagram" title="Instagram"><img src="social-instagram.svg" alt=""></a><a href="https://www.tiktok.com/@agentello" target="_blank" rel="noopener" aria-label="Agentello auf TikTok" title="TikTok"><img src="social-tiktok.svg" alt=""></a></span></div><div class="in"><p style="margin:0;padding:6px 0 14px;font-size:.85rem;color:var(--muted)">Bilder auf dieser Seite sind mit KI erstellt.</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),nav=$('nav'),mb=$('mb'),menu=o=>{nav.classList.toggle('on',o);mb.setAttribute('aria-expanded',o)};
+$('th').onclick=()=>{const d=document.documentElement,t=d.dataset.theme==='light'?'dark':'light';d.dataset.theme=t;try{localStorage.setItem('farbe',t)}catch(e){}};
+mb.onclick=()=>menu(!nav.classList.contains('on'));nav.onclick=()=>menu(false);
+const sb=$('sb'),sl=$('sl'),spr=o=>{sl.hidden=!o;sb.setAttribute('aria-expanded',o)};
+sb.onclick=()=>spr(sl.hidden);addEventListener('click',e=>{if(!$('sp').contains(e.target))spr(false)});addEventListener('keydown',e=>{if(e.key==='Escape'&&!sl.hidden){spr(false);sb.focus()}});
+}
+</script>
+</body>
+</html>
